@@ -59,3 +59,4 @@ Required variable:
 * Displays meaningful error messages for API failures
 * Form validation with inline errors
 * Handles 400 and 404 API errors appropriately
+* Tasks for FE interview
